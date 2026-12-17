@@ -132,7 +132,6 @@ ZESM rozlišuje **dva typy** určení skutečného majitele:
 ## 11. Klíčové judikatorní opěry
 
 - **SDEU C-37/20 a C-601/20** *WM a Sovim SA proti Luxembourg Business Registers* (rozsudek z 22. 11. 2022) — neplatnost čl. 30 odst. 5 písm. c) 4AMLD v rozsahu, v jakém umožňuje veřejný přístup; vede k novele ZESM zákonem č. 245/2022 Sb.
-- **SDEU C-601/22** *Sovim* (předběžné otázky navazující na C-37/20) — potvrzení dopadu na národní evidence.
 - **NSS** (rozhodnutí týkající se 1. AML kontrol a 2. odpovědnosti za nezápis) — průběžně doplňováno.
 - Krajské soudy (rejstříkové) — usnesení o odmítnutí návrhu (§ 28), o nesrovnalosti (§ 48), o znepřístupnění (§ 32).
 
